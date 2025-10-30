@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operasi Matriks Interaktif</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Operasi Matriks Interaktif</h1>
+        <p>Hitung semua operasi matriks secara otomatis!</p>
+    </header>
+
+    <main>
+        <section class="matrix-settings">
+            <h2>Masukkan Ukuran Matriks</h2>
+            <div class="input-row">
+                <label>Baris:</label>
+                <input type="number" id="rows" min="1" max="5" value="2">
+                <label>Kolom:</label>
+                <input type="number" id="cols" min="1" max="5" value="2">
+                <button id="generate">Buat Matriks</button>
+            </div>
+        </section>
+
+        <section id="matrices" class="hidden">
+            <h2>Isi Nilai Matriks</h2>
+            <div class="matrix-container">
+                <div>
+                    <h3>Matriks A</h3>
+                    <div id="matrixA" class="matrix-grid"></div>
+                </div>
+                <div>
+                    <h3>Matriks B</h3>
+                    <div id="matrixB" class="matrix-grid"></div>
+                </div>
+            </div>
+            <button id="calculate">Hitung Semua Operasi</button>
+        </section>
+
+        <section id="result" class="hidden">
+            <h2>Hasil Operasi Matriks</h2>
+            <div id="resultsTable"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Operasi Matriks Interaktif | Dibuat oleh Mahardika</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
